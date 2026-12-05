@@ -1,0 +1,4 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Sabor do Trigo | Padaria</title><link rel="stylesheet" href="/static/loja/style.css"></head><body>
+<header><div class="nav"><a class="brand" href="/"><span class="mark">✳</span><span>Sabor do Trigo<small>PADARIA ARTESANAL</small></span></a><nav><a href="/">Cardápio</a><a class="cartlink" href="/carrinho/">Meu carrinho <b>{{ contagem }}</b></a></nav></div></header>
+<main class="wrap">{% for mensagem in messages %}<div class="notice" role="status">{{ mensagem }}</div>{% endfor %}{% block content %}{% endblock %}</main>
+<footer><div>Sabor do Trigo · Projeto acadêmico IESB</div><span>Pedidos para entrega ou retirada</span></footer></body></html>
